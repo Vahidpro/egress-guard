@@ -1,0 +1,23 @@
+{
+  "name": "egress-guard-monorepo",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Monorepo for egress-guard: Zero-Dependency Client-Side Runtime Supply-Chain & Egress Guard",
+  "scripts": {
+    "build": "pnpm --filter egress-guard build && pnpm --filter @egress-guard/playground build",
+    "test": "pnpm --filter egress-guard test",
+    "typecheck": "pnpm -r typecheck",
+    "verify:pkg": "pnpm --filter egress-guard verify",
+    "dev:playground": "pnpm --filter @egress-guard/playground dev",
+    "changeset": "changeset",
+    "version-packages": "changeset version",
+    "release": "pnpm --filter egress-guard build && pnpm --filter egress-guard publint && changeset publish"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.29.0",
+    "typescript": "^5.8.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "name": "egress-guard",
+  "version": "0.1.0",
+  "description": "Zero-dependency client-side runtime supply-chain & data exfiltration guard for fetch, XHR, sendBeacon, WebSocket, DOM injections, and browser storage secrets.",
+  "keywords": [
+    "security",
+    "supply-chain",
+    "client-side-security",
+    "egress",
+    "exfiltration",
+    "rasp",
+    "browser-security",
+    "csp",
+    "dlp",
+    "sentry",
+    "react",
+    "typescript"
+  ],
+  "homepage": "https://vahidpro.github.io/egress-guard/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vahidpro/egress-guard.git",
+    "directory": "packages/egress-guard"
+  },
+  "bugs": {
+    "url": "https://github.com/Vahidpro/egress-guard/issues"
+  },
+  "author": {
+    "name": "Vahid Parsafar",
+    "url": "https://vahidparsafar.com"
+  },
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./react": {
+      "import": {
+        "types": "./dist/react/index.d.ts",
+        "default": "./dist/react/index.js"
+      },
+      "require": {
+        "types": "./dist/react/index.d.cts",
+        "default": "./dist/react/index.cjs"
+      }
+    }
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\" && tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "publint": "publint --strict",
+    "size": "node ./scripts/check-size.mjs",
+    "verify": "pnpm build && pnpm publint && pnpm size"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.2.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "jsdom": "^26.0.0",
+    "publint": "^0.3.12",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "tsup": "^8.4.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.1.0"
+  }
+}
