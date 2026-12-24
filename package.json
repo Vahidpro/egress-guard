@@ -11,7 +11,7 @@
     "dev:playground": "pnpm --filter @egress-guard/playground dev",
     "changeset": "changeset",
     "version-packages": "changeset version",
-    "release": "pnpm --filter egress-guard build && pnpm --filter egress-guard publint && changeset publish"
+    "release": "pnpm --filter egress-guard build && pnpm --filter egress-guard publint && node -e \"const {execSync}=require('node:child_process'),p=require('./packages/egress-guard/package.json');try{execSync('npm view '+p.name+'@'+p.version+' version',{stdio:'ignore'});console.log(p.name+'@'+p.version+' already published, skipping.');}catch{execSync('npm publish ./packages/egress-guard --provenance --access public',{stdio:'inherit'});}\" && changeset tag"
   },
   "devDependencies": {
     "@changesets/cli": "^2.29.0",
