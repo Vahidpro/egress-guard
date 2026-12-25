@@ -2,10 +2,12 @@
 
 > Zero-dependency **Client-Side Runtime Supply-Chain & Data Exfiltration Guard** for modern web apps—protecting `fetch`, `XHR`, `sendBeacon`, `WebSocket`, dynamic DOM injections, and browser storage secrets.
 
+[![npm version](https://img.shields.io/npm/v/egress-guard.svg)](https://www.npmjs.com/package/egress-guard)
+[![CI](https://github.com/Vahidpro/egress-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/Vahidpro/egress-guard/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](#)
-[![Core Gzip Size](https://img.shields.io/badge/core%20size-%3C5.5KB%20gzip-informational.svg)](#)
-[![Live Simulator](https://img.shields.io/badge/live%20demo-Attack%20Simulator-10b981.svg)](https://vahidpro.github.io/egress-guard/)
+[![Core Gzip Size](https://img.shields.io/badge/core%20size-5.16KB%20gzip-informational.svg)](#)
+[![Live Inspector](https://img.shields.io/badge/live%20demo-Egress%20Inspector-09090b.svg)](https://vahidpro.github.io/egress-guard/)
 
 ---
 
